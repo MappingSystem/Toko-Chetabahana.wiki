@@ -1,9 +1,9 @@
 __TOC__
 
+=Definisi=
 Dari Wikipedia bahasa Indonesia, ensiklopedia bebas<br>
 https://id.wikipedia.org/wiki/Google_App_Engine
 
-=Definisi=
 [[App Engine|https://cloud.google.com/appengine/]] merupakan platform yang memungkinkan pengembang untuk membuat dan menjalankan aplikasi-aplikasi web dengan fasilitas hosting di server Google[1]. Versi gratis dari platform ini memiliki kapasitas penyimpanan 500 MB dan kapasitas CPU dan lebar pita (bandwidth) yang cukup untuk 5 juta page-view setiap bulannya.[1]
 
 Saat diluncurkan, bahasa pemrograman yang mendukung adalah Python. Versi terbatas dari web framework Django juga tersedia[1]. Demikian halnya dengan framework aplikasi Google yang fungsinya sama dengan JSP atau ASP.NET.[1]
