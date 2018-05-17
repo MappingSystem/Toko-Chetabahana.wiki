@@ -9,3 +9,10 @@ https://id.wikipedia.org/wiki/Google_App_Engine
 Saat diluncurkan, bahasa pemrograman yang mendukung adalah Python. Versi terbatas dari web framework Django juga tersedia[1]. Demikian halnya dengan framework aplikasi Google yang fungsinya sama dengan JSP atau ASP.NET.[1]
 
 Google App Engine mendukung aplikasi yang ditulis dalam bahasa pemrogaman[2]. Dengan lingkungan runtime Java App Engine, pengguna dapat membangun aplikasi yang menggunakan standar teknologi Java, termasuk JVM, Java servlet, dan bahasa pemrograman Java atau bahasa lainnya menggunakan JVM-based atau compiler, seperti JavaScript atau Ruby[2]. App Engine juga menyediakan lingkungan runtime khusus Python, yang mencakup bahasa Python dan perpustakaan standar (standard library) Python[2]. Java dan lingkungan runtime Python dibangun untuk memastikan bahwa aplikasi yang dibangun dapat berjalan cepat, aman, dan tanpa gangguan dari aplikasi lain pada sistem. [2]
+
+==Benefit==
+https://github.com/GoogleCloudPlatform/prediction-try-java-python
+
+=Penggunaan=
+==Cara Daftar==
+==Cara Pakai==
