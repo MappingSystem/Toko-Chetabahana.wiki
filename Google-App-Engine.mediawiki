@@ -18,8 +18,15 @@ Google App Engine mendukung aplikasi yang ditulis dalam bahasa pemrogaman[2]. De
 *https://github.com/GoogleCloudPlatform/nodejs-docker
 *https://github.com/GoogleCloudPlatform/wordpress-plugins
 *https://github.com/GoogleCloudPlatform/prediction-try-java-python
+*https://github.com/masci/django-appengine-toolkit
 *https://github.com/GoogleCloudPlatform/webapp2
+*https://github.com/googlearchive/compute-appengine-timeout-python
 [[projek lainnya|https://github.com/search?o=desc&p=9&q=Google+App+Engine&s=stars&type=Repositories]]
+
+=Penggunaan=
+==Cara Daftar==
+==Cara Pakai==
+https://developers.google.com/appengine/docs/python/gettingstartedpython27/
 
 =Penggunaan=
 ==Cara Daftar==
