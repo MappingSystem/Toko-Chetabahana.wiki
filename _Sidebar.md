@@ -6,7 +6,7 @@ You are browsing our **wiki** :
 * [Home](https://github.com/MarketLeader)
 * [Konsep](https://marketleader.github.io/)
 * [Presentasi](https://chetabahana.github.io/)
-* [Repository](https://github.com/chetabahana/chetabahana.github.io)
+* [Dokumentasi](https://github.com/chetabahana/chetabahana.github.io/wiki)
 * [Bagan Project](https://github.com/MarketLeader/marketleader.github.io/wiki)
 * [Project Tutorial](https://github.com/MarketLeader/Tutorial-HelloWorld)
 * [Google Sites API](https://github.com/MarketLeader/Google-Sites-API)
