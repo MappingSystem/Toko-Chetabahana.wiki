@@ -1,5 +1,5 @@
 # Implementasi
-You are browsing our **wiki** :  
+You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Toko-Chetabahana)**   
       
 [![Chetabahana Project](https://chetabahana.github.io/logo.png)](https://chetabahana.github.io/)    
 ## Navigasi
