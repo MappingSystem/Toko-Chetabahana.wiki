@@ -10,7 +10,7 @@ You are browsing our **wiki** :
 * [Konsep Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki)
 * [Project Tutorial](https://github.com/MarketLeader/Tutorial-HelloWorld/wiki)
 * [Google Sites API](https://github.com/MarketLeader/Google-Sites-API/wiki)
-* [Google-Content-API](https://github.com/MarketLeader/Google-Content-API/wiki)
+* [Google Content API](https://github.com/MarketLeader/Google-Content-API/wiki)
 * [Google AdWords API](https://github.com/MarketLeader/Google-AdWords-API/wiki)
 * [Project Implementasi](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
 
