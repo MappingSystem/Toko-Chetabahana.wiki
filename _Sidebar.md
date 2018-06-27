@@ -5,9 +5,9 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Toko-Che
 ## Navigasi
 * [Home](https://chetabahana.github.io)
 * [Project](https://github.com/MarketLeader)
-* [Pratinjau](https://github.com/chetabahana/chetabahana.github.io/wiki)
+* [Pratinjau](https://github.com/chetabahana/chetabahana.github.io/wiki/Beranda)
 * [Skema Kerja](https://marketleader.github.io/)
-* [Konsep Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki)
+* [Konsep Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki/Beranda)
 * [Project Tutorial](https://github.com/MarketLeader/Tutorial-HelloWorld/wiki)
 * [Google Sites API](https://github.com/MarketLeader/Google-Sites-API/wiki)
 * [Google Content API](https://github.com/MarketLeader/Google-Content-API/wiki)
