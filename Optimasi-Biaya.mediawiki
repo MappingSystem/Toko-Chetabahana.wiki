@@ -66,7 +66,7 @@ Namun jika bisnis Anda sesuai untuk biaya tagihan minimum US$ 100 perbulan maka 
 
 Apabila sudah bisa cover US$ 1000 per bulan jika perlu pertimbangkan untuk memasang ''[[Redis|https://redis.io/]]'' untuk solusi memory penyimpanan data (via [[Marketplace US $350|https://console.cloud.google.com/marketplace/details/click-to-deploy-images/redis?pli=1]] per bulan).
 
-===Update===
+===Upgrade===
 [[<img src=https://cdn-images-1.medium.com/max/1200/1*Zwd6oFv53d4aHSspW9g2Ag.png>|https://medium.com/swift2go/serverless-google-app-engine-flex-docker-runtime-cloud-sql-backend-with-swift-vapor-web-alfian-c8310acfea0d]]
 
 Konfigurasi sebelum di pindah ke GCE atau ke GKE harus diusahakan tetap berjalan dengan sub domain utama 'www'. 
