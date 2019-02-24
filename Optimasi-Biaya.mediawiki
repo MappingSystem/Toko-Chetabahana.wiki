@@ -27,6 +27,32 @@ __TOC__
 ==Komponen Biaya==
 Untuk melihat harga masing layanan kita bisa lihat di Price List. Berikut ini kita bahas masing² komponen biaya.
 
+===Arsitektur Web===
+Komposisinya bisa digambarkan dengan tabel berikut.
+
+<table>
+  <thead><tr><th>Topic</th><th>Aplikasi</th><th>Database</th><th>Runtime</th><th>Host</th><th>Future</th><th>Dok</th></tr></thead>
+  <tbody>  
+    <tr><td># [[Beranda|https://www.chetabahana.com/beranda]]</td><td>-</td><td>-</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td># [[Panduan|https://www.chetabahana.com/panduan]]</td><td>Disqus</td><td>-</td><td>javascript</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Cara Berjualan|https://www.chetabahana.com/panduan/penjual]]</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Cara Belanja|https://www.chetabahana.com/panduan/pembeli]]</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]</td><td>-</td><td>-</td><td>go</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td># [[Konsep|https://www.chetabahana.com/konsep]]</td><td>Jekyll</td><td>GraphSQL</td><td>ruby</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]</td><td>Spynx</td><td>CloudFire</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]</td><td>Drupal</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]</td><td>Joomla</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
+    <tr><td># [[Produk|https://www.chetabahana.com/produk]]</td><td>Saleor</td><td>Postgres</td><td>python</td><td>GAE(F)</td><td>GKE</td><td>-</td></tr>
+    <tr><td># [[Blog|https://www.chetabahana.com/blog]]</td><td>Wordpress</td><td>MySQL</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
+  </tbody>
+</table>
+
+Dari tabel ini dapat dilihat bahwa milestone dari project ini ada di [[Aplikasi Saleor|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Saleor]]. Untuk antisipasi pengembangan bisnis maka aplikasi Saleor sebaiknya ditempatkan dalam container sehingga memudahkan untuk memuat ulang update image terbaru.
+
+Alasan penempatan di GAE (Flexible) adalah karena GAE (Standard) tidak support untuk penempatan image docker. Penerusan URL di GAE (Flexible) bisa di expose dan diatur dan penerusan  tetap memakai domain utama spt di GAE Standar
+
+Kedepan jika peningkatan bisnis Anda sudah berjalan semakin kencang maka penempatan di GAE semua harus diboyong ke Cluster dengan GKE (Kubernetes) yang penerusannya menggunakan Load Balancing. Untuk masalah pembiayaan Kita sudah bahas secara detil pada bagian ''[[Optimasi Biaya|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]]''.
+
 ===Billing===
 Biaya tagihan perbulan dengan spesifikasi serve paling minimum diperkirakan sekitar US $30 hanya untuk Aplikasi Saleor ini saja. Untuk antisipasi Free Tier maka tagihan di setel untuk berada dibawah US $ 25 per bulan sehingga dalam satu tahun tidak lebih dari US $ 300/
 
