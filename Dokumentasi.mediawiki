@@ -6,7 +6,7 @@ Hal yang tak kalah penting dalam pengembangan projeck ini adalah dokumentasi.
 Secara keseluruhan dokumentasi dari Project Chetabahana mengikuti arsitektur website. Komposisinya bisa digambarkan dengan tabel berikut.
 
 <table>
-  <thead><tr><th>Topic</th><th>Aplikasi</th></tr></thead>
+  <thead><tr><th>Topic</th><th>Aplikasi</th><th>Host</th><th>Runtime</th><th>Future</th><th>Dok</th></tr></thead>
   <tbody>  
     <tr><td># [[Beranda|https://www.chetabahana.com/beranda]]</td><td>-</td></tr>
     <tr><td># [[Panduan|https://www.chetabahana.com/panduan]]</td><td>Disqus</td></tr>
