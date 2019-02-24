@@ -1,6 +1,10 @@
 __TOC__
 ==Konfigurasi==
+Hal yang tak kalah penting dalam pengembangan projeck ini adalah dokumentasi.
+
 ===Arsitektur===
+Secara keseluruhan dokumentasi dari Project Chetabahana mengikuti arsitektur website. Komposisinya bisa digambarkan dengan tabel berikut.
+
 <table>
   <thead><tr><th>Topic</th><th>Aplikasi</th></tr></thead>
   <tbody>  
