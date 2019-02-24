@@ -25,7 +25,7 @@ Welcome to the Toko-Chetabahana wiki!
 __TOC__
 
 ==Komponen Biaya==
-==Pelabelan==
+==Pemisahan via Label==
 ==''Referensi''==
 
 * [[Google Cloud - Price List|https://cloud.google.com/pricing/list]]
