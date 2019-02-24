@@ -20,14 +20,12 @@ Welcome to the Toko-Chetabahana wiki!
   </tbody>
 </table>
 
-
-
 __TOC__
 
 ==Komponen Biaya==
 Untuk melihat harga masing layanan kita bisa lihat di Price List. Berikut ini kita bahas masing² komponen biaya.
 
-===Arsitektur Web===
+===Web===
 Komposisinya bisa digambarkan dengan tabel berikut.
 
 <table>
