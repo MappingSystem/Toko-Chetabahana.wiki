@@ -8,17 +8,17 @@ Secara keseluruhan dokumentasi dari Project Chetabahana mengikuti arsitektur web
 <table>
   <thead><tr><th>Topic</th><th>Aplikasi</th><th>Database</th><th>Runtime</th><th>Host</th><th>Future</th><th>Dok</th></tr></thead>
   <tbody>  
-    <tr><td># [[Beranda|https://www.chetabahana.com/beranda]]</td><td>-</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td># [[Panduan|https://www.chetabahana.com/panduan]]</td><td>Disqus</td><td>javascript</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>## [[Cara Berjualan|https://www.chetabahana.com/panduan/penjual]]</td><td>JChat</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>## [[Cara Belanja|https://www.chetabahana.com/panduan/pembeli]]</td><td>JChat</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]</td><td>-</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td># [[Konsep|https://www.chetabahana.com/konsep]]</td><td>Jekyll</td><td>ruby</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>## [[Portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]</td><td>Spynx</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
-    <tr><td>## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]</td><td>Drupal</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
-    <tr><td>## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]</td><td>Joomla</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
-    <tr><td># [[Produk|https://www.chetabahana.com/produk]]</td><td>Saleor</td><td>python</td><td>GAE(F)</td><td>GKE</td><td>-</td></tr>
-    <tr><td># [[Blog|https://www.chetabahana.com/blog]]</td><td>Wordpress</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
+    <tr><td># [[Beranda|https://www.chetabahana.com/beranda]]</td><td>-</td><td>-</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td># [[Panduan|https://www.chetabahana.com/panduan]]</td><td>Disqus</td><td>-</td><td>javascript</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Cara Berjualan|https://www.chetabahana.com/panduan/penjual]]</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Cara Belanja|https://www.chetabahana.com/panduan/pembeli]]</td><td>JChat</td><td>-</td><td>java</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]</td><td>-</td><td>-</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td># [[Konsep|https://www.chetabahana.com/konsep]]</td><td>Jekyll</td><td>-</td><td>ruby</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]</td><td>Spynx</td><td>cloudfire</td><td>python</td><td>GAE(S)</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]</td><td>Drupal</td><td>mysql</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
+    <tr><td>## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]</td><td>Joomla</td><td>mysql</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
+    <tr><td># [[Produk|https://www.chetabahana.com/produk]]</td><td>Saleor</td><td>postgres</td><td>python</td><td>GAE(F)</td><td>GKE</td><td>-</td></tr>
+    <tr><td># [[Blog|https://www.chetabahana.com/blog]]</td><td>Wordpress</td><td>mysql</td><td>php</td><td>GCE</td><td>-</td><td>-</td></tr>
   </tbody>
 </table>
 
