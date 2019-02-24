@@ -1,6 +1,5 @@
 __TOC__
 ==Navigasi==
-===Side Bar===
 ===Halaman===
 Layout
 <table>
@@ -93,6 +92,10 @@ Content goes here..
   </tbody>
 </table>
 ```
+
+===Side Bar===
+
+
 ===Footer===
 ```txt
 ## License
