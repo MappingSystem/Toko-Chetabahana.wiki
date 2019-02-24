@@ -8,8 +8,8 @@ Lihat ''[[Setel Pnrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/
 ## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]
 # [[Konsep|https://www.chetabahana.com/konsep]]
 ## [[Portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]
-## [[Jaringan kami|https://www.chetabahana.com/konsep/portfolio/index.html]]
-## [[Sosial Media|https://www.chetabahana.com/konsep/portfolio/index.
+## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]
+## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]
 # [[Produk|https://www.chetabahana.com/produk]]
 # [[Blog|https://www.chetabahana.com/blog]]
 ```yaml
