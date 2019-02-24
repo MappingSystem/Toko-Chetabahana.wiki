@@ -18,3 +18,5 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Toko-Che
 ### Daftar Isi
 * [[Beranda|Home]]
 * [[Optimasi Biaya]]
+* [[Optimasi Waktu]]
+* [[Optimasi Tenaga]]
