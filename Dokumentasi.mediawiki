@@ -18,17 +18,18 @@ __TOC__
   </tbody>
 </table>
 
+===Penerusan===
+Lihat ''[[Setel Penrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Penerusan]]''
+
+* App Yaml
 ```yaml
-App Yaml
 #gcloud app deploy --version=v1-2
 env: standard
 runtime: python37
 instance_class: F1
 default_expiration: "10m"
 
-===Penerusan===
-Lihat ''[[Setel Penrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Penerusan]]''
-
+* handlers
 ```yaml
 * handlers:
 # site root
