@@ -5,7 +5,7 @@ __TOC__
   <thead><tr><th>Topic</th><th>Aplikasi</th></tr></thead>
   <tbody>  
     <tr><td># [[Beranda|https://www.chetabahana.com/beranda]]</td><td>-</td></tr>
-    <tr><td># [[Panduan|https://www.chetabahana.com/panduan]]</td><td>-</td></tr>
+    <tr><td># [[Panduan|https://www.chetabahana.com/panduan]]</td><td>Disqus</td></tr>
     <tr><td>## [[Cara Berjualan|https://www.chetabahana.com/panduan/penjual]]</td><td>-</td></tr>
     <tr><td>## [[Cara Belanja|https://www.chetabahana.com/panduan/pembeli]]</td><td>-</td></tr>
     <tr><td>## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]</td><td>-</td></tr>
