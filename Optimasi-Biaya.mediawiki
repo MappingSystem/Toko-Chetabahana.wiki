@@ -36,9 +36,7 @@ Biaya tagihan perbulan dengan spesifikasi serve paling minimum diperkirakan seki
 
 - Penerusan URL di GAE (Flexible) bisa di expose dan diatur dan penerusan  tetap memakai domain utama spt di GAE Standar
 
- Untuk antisipasi pengembangan bisnis maka aplikasi saleor sebaikbya sitempatkan dalam cobtainer sehingga memudahkan untuk memuat ulang update image terbaru.
-
-- GAE (Standard) tidak support untuk penempatan image docker.
+Untuk antisipasi pengembangan bisnis maka aplikasi saleor sebaikbya sitempatkan dalam cobtainer sehingga memudahkan untuk memuat ulang update image terbaru.
 
 
 ===Cara Update===
