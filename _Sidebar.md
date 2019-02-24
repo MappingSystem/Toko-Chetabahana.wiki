@@ -21,7 +21,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Toko-Che
   * [[Skema]]
   * [[Diskusi]]
   * [[Publikasi]]
-  * [[Stock Barang]]
+  * [[Stok Barang]]
 * [[Optimasi]]
   * [[Optimasi Biaya]]
   * [[Optimasi Waktu]]
