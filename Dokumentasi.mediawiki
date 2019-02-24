@@ -3,19 +3,6 @@ __TOC__
 https://www.chetabahana.com/konsep/portfolio/index.html
 ==Referensi==
 ==Navigasi==
-===Table Of Contents===
-```
-__TOC__
-
-==Konfigurasi==
-==Referensi==
-==Navigasi==
-==''Referensi''==
-* [[Mediawiki - Cara format|https://m.mediawiki.org/wiki/Help:Formatting]]
-* [[wikitext|https://en.m.wikipedia.org/wiki/Help:Wikitext]]
-* [[cheatsheet|https://en.m.wikipedia.org/wiki/Help:Cheatsheet]]
-* [[syntax|https://www.dokuwiki.org/wiki:syntax]]
-```
 ===Halaman===
 Layout
 <table>
@@ -149,7 +136,6 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Toko-Che
 * [[Kesimpulan]]
   * [[Kata Akhir]]
 ```
-
 ===Footer===
 ```txt
 ## License
@@ -170,6 +156,20 @@ This documentation is licensed under Apache License, Version 2.0.
 > See the License for the specific language governing permissions and
 > limitations under the License.
 ```
+===TOC===
+```
+__TOC__
+
+==Konfigurasi==
+==Referensi==
+==Navigasi==
+==''Referensi''==
+* [[Mediawiki - Cara format|https://m.mediawiki.org/wiki/Help:Formatting]]
+* [[wikitext|https://en.m.wikipedia.org/wiki/Help:Wikitext]]
+* [[cheatsheet|https://en.m.wikipedia.org/wiki/Help:Cheatsheet]]
+* [[syntax|https://www.dokuwiki.org/wiki:syntax]]
+```
+
 ==''Referensi''==
 * [[Mediawiki - Cara format|https://m.mediawiki.org/wiki/Help:Formatting]]
 * [[wikitext|https://en.m.wikipedia.org/wiki/Help:Wikitext]]
