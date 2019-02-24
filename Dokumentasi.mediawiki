@@ -1,6 +1,6 @@
 __TOC__
 ==Konfigurasi==
-Lihat ''[[Setel Penrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Penerusan]]''
+===Arsitektur===
 <table>
   <thead><tr><th>Topic</th><th>Aplikasi</th></tr></thead>
   <tbody>  
@@ -26,7 +26,11 @@ runtime: python37
 instance_class: F1
 default_expiration: "10m"
 
-handlers:
+===Penerusan===
+Lihat ''[[Setel Penrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Penerusan]]''
+
+```yaml
+* handlers:
 # site root
 - url: /
   static_files: index.html
@@ -49,7 +53,8 @@ handlers:
   redirect_http_response_code: 301
   script: auto
 ```
-Dispatch yaml
+
+* Dispatch yaml
 ```yaml
 # gcloud app deploy dispatch.yaml
 dispatch:
