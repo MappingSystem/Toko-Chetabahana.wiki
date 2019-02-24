@@ -168,3 +168,7 @@ This documentation is licensed under Apache License, Version 2.0.
 > limitations under the License.
 ```
 ==Referensi==
+* [[Mediawiki - Cara format|https://m.mediawiki.org/wiki/Help:Formatting]]
+* [[wikitext|https://en.m.wikipedia.org/wiki/Help:Wikitext]]
+* [[cheatsheet|https://en.m.wikipedia.org/wiki/Help:Cheatsheet]]
+* [[syntax|https://www.dokuwiki.org/wiki:syntax]]
