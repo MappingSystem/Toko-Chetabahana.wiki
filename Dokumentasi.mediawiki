@@ -9,7 +9,7 @@ __TOC__
     <tr><td>## [[Cara Berjualan|https://www.chetabahana.com/panduan/penjual]]</td><td>-</td></tr>
     <tr><td>## [[Cara Belanja|https://www.chetabahana.com/panduan/pembeli]]</td><td>-</td></tr>
     <tr><td>## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]</td><td>-</td></tr>
-    <tr><td># [[Konsep|https://www.chetabahana.com/konsep]]</td><td>-</td></tr>
+    <tr><td># [[Konsep|https://www.chetabahana.com/konsep]]</td><td>Jekyll</td></tr>
     <tr><td>## [[Portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]</td><td>Spynx</td></tr>
     <tr><td>## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]</td><td>Drupal</td></tr>
     <tr><td>## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]</td><td>Joomla</td></tr>
