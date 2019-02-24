@@ -1,1 +1,5 @@
-https://cloud.google.com/pricing/list
+__TOC__
+
+==''Referensi''==
+
+* [[Google Cloud - Price List|https://cloud.google.com/pricing/list]]
