@@ -1,5 +1,9 @@
 __TOC__
 ==Navigasi==
+===Table Of Contents===
+```
+__TOC__
+```
 ===Halaman===
 Layout
 <table>
