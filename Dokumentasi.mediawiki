@@ -1,6 +1,6 @@
 __TOC__
 ==Konfigurasi==
-Lihat ''[[Setel Pnrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Penerusan]]''
+Lihat ''[[Setel Penrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Penerusan]]''
 # [[Beranda|https://www.chetabahana.com/beranda]]
 # [[Panduan|https://www.chetabahana.com/panduan]]
 ## [[Cara Berjualan|https://www.chetabahana.com/panduan/penjual]]
