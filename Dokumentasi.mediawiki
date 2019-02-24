@@ -1,10 +1,11 @@
 __TOC__
 ==Konfigurasi==
-* [[Beranda|https://www.chetabahana.com/beranda]]
-* [[Panduan|https://www.chetabahana.com/panduan]]
-* [[Konsep|https://www.chetabahana.com/konsep/portfolio/index.html]]
-* [[Produk|https://www.chetabahana.com/produk]]
-* [[Blog|https://www.chetabahana.com/blog]]
+# [[Beranda|https://www.chetabahana.com/beranda]]
+# [[Panduan|https://www.chetabahana.com/panduan]]
+# [[Konsep|https://www.chetabahana.com/konsep]]
+## [[Konsep|https://www.chetabahana.com/konsep/portfolio/index.html]]
+# [[Produk|https://www.chetabahana.com/produk]]
+# [[Blog|https://www.chetabahana.com/blog]]
 ```yaml
 App Yaml
 #gcloud app deploy --version=v1-2
