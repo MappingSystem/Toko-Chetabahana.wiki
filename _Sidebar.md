@@ -17,11 +17,16 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Toko-Che
 
 ### Daftar Isi
 * [[Beranda|Home]]
+* [[Monitor]]
+  * [[Skema]]
+  * [[Promosi]]
+  * [[Stock Barang]]
 * [[Optimasi]]
   * [[Optimasi Biaya]]
   * [[Optimasi Waktu]]
   * [[Optimasi Tenaga]]
 * [[Penerapan]]
+  * [[Efisiensi]]
   * [[Otomasi Online]]
   * [[Otomasi Ofline]]
 * [[Pengembangan]]
