@@ -11,8 +11,8 @@ __TOC__
     <tr><td>## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]</td><td>-</td></tr>
     <tr><td># [[Konsep|https://www.chetabahana.com/konsep]]</td><td>-</td></tr>
     <tr><td>## [[Portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]</td><td>Spynx</td></tr>
-    <tr><td>## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]</td><td>-</td></tr>
-    <tr><td>## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]</td><td>-</td></tr>
+    <tr><td>## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]</td><td>Drupal</td></tr>
+    <tr><td>## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]</td><td>Joomla</td></tr>
     <tr><td># [[Produk|https://www.chetabahana.com/produk]]</td><td>Saleor</td></tr>
     <tr><td># [[Blog|https://www.chetabahana.com/blog]]</td><td>Wordpress</td></tr>
   </tbody>
