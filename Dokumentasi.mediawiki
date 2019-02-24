@@ -1,6 +1,27 @@
 __TOC__
 ==Konfigurasi==
+https://www.chetabahana.com/beranda
+https://www.chetabahana.com/panduan
 https://www.chetabahana.com/konsep/portfolio/index.html
+https://www.chetabahana.com/produk
+https://www.chetabahana.com/blog
+
+Dispatch yaml
+```yaml
+# gcloud app deploy dispatch.yaml
+dispatch:
+  # Default service serves the typical web resources and all static resources.
+  - url: "*/img/favicon.ico"
+    service: default
+
+  # Send to portfolio
+  - url: "*/konsep/portfolio/*"
+    service: portfolio
+
+  # Default service serves simple hostname request.
+  - url: "www.chetabahana.com/*"
+    service: default
+```
 ==Referensi==
 ==Navigasi==
 ===Halaman===
