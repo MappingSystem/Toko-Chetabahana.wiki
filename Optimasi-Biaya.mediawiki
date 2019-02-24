@@ -58,15 +58,15 @@ Jika digabung dengan biaya CloudSQL maka perlu di setel sebagai antisipasi tagih
 
 Untuk antisipasi tagihan saat kredit sudah expired selagi bisnis belum berkembang maka bisa antisipasi dengan menghentikan instance di GAE (Flexible) dan Cloud SQL. Layanan lain tak perlu di stop sepanjang bekerja dibawah Always Free.
 
-Namun jika bisnis Anda sesuai untuk biaya tagihan minimum US$ 100 perbulan maka untuk meningkatkan kinerja konfigurasinya bisa dilakukan ke GCE atau ke Cluster via GKE (Kubernetes). 
-
-Apabila sudah bisa cover US$ 1000 jika perlu pertimbangkan untuk memasang [[Redis|https://console.cloud.google.com/marketplace/details/click-to-deploy-images/redis?pli=1]] untuk solusi memory penyimpanan data (via Marketplace US $300 per bulan).
-
-===Update===
 Kedepan jika peningkatan bisnis Anda sudah berjalan maka penempatan di GAE baik Standard maupun Flexible semua perlu ditingkatkan penerusan nya dengan menggunakan Load Balancing. 
 
-Jika biayanya masih berat maka Anda bisa tempatkan dulu di ke GCE kemudian atur penerusan nya [[via Nginx|https://cloud.google.com/community/tutorials/https-load-balancing-nginx]].
+Biaya Load Balancing minimum US 24. Jd total sekitar  US $ 50. Jika masih berat maka Anda bisa tempatkan dulu di ke GCE kemudian atur penerusan nya [[via Nginx|https://cloud.google.com/community/tutorials/https-load-balancing-nginx]].
 
+Namun jika bisnis Anda sesuai untuk biaya tagihan minimum US$ 100 perbulan maka untuk meningkatkan kinerja konfigurasinya bisa dilakukan ke ke Cluster via GKE (Kubernetes). 
+
+Apabila sudah bisa cover US$ 1000 per bulan jika perlu pertimbangkan untuk memasang [[Redis|https://console.cloud.google.com/marketplace/details/click-to-deploy-images/redis?pli=1]] untuk solusi memory penyimpanan data (via Marketplace US $300 per bulan).
+
+===Update===
 [[<img src=https://cdn-images-1.medium.com/max/1200/1*Zwd6oFv53d4aHSspW9g2Ag.png>|https://medium.com/swift2go/serverless-google-app-engine-flex-docker-runtime-cloud-sql-backend-with-swift-vapor-web-alfian-c8310acfea0d]]
 
 Konfigurasi sebelum di pindah ke GCE atau ke GKE harus diusahakan tetap berjalan dengan sub domain utama 'www'. 
