@@ -1,12 +1,13 @@
 __TOC__
+==Arsitektur==
+==Konfigurasi==
 ==Navigasi==
 ===Table Of Contents===
 ```
 __TOC__
 ==Arsitektur==
 ==Konfigurasi==
-==Upgrade==
-==Maintenance==
+==Navigasi==
 ==Referensi==
 * [[Getting Started|https://docs.getsaleor.com/en/latest/gettingstarted.html#getting-started]]
 * [[Documentation - pdf|https://media.readthedocs.org/pdf/saleor/stable/saleor.pdf]]
@@ -166,3 +167,4 @@ This documentation is licensed under Apache License, Version 2.0.
 > See the License for the specific language governing permissions and
 > limitations under the License.
 ```
+==Referensi==
