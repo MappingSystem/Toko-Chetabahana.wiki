@@ -49,18 +49,17 @@ Dari tabel ini dapat dilihat bahwa milestone dari project ini ada di [[Aplikasi 
 
 Alasan penempatan di GAE (Flexible) adalah karena GAE (Standard) tidak support untuk penempatan image docker. Penerusan URL di GAE (Flexible) bisa di expose dan diatur dan penerusan  tetap memakai domain utama spt di GAE Standar
 
-[[<img src=https://cdn-images-1.medium.com/max/1200/1*Zwd6oFv53d4aHSspW9g2Ag.png>|https://medium.com/swift2go/serverless-google-app-engine-flex-docker-runtime-cloud-sql-backend-with-swift-vapor-web-alfian-c8310acfea0d]]
-
-Kedepan jika peningkatan bisnis Anda sudah berjalan maka penempatan di GAE baik Standard maupun Flexible semua penerusan nya perlu diatur dengan menggunakan Load Balancing. Jika semakin kencang harus diboyong ke Cluster via GKE (Kubernetes). 
-
 ===Billing===
 Biaya tagihan perbulan dengan spesifikasi serve paling minimum diperkirakan sekitar US $30 hanya untuk Aplikasi Saleor ini saja. Untuk antisipasi Free Tier maka tagihan di setel untuk berada dibawah US $ 25 per bulan sehingga dalam satu tahun tidak lebih dari US $ 300.
 
 Untuk antisipasi tagihan saat kredit sudah expired selagi bisnis belum berkembang maka bisa antisipasi dengan menghentikan instance di GAE (Flexible) dan Cloud SQL. Layanan lain tak perlu di stop sepanjang bekerja dibawah Always Free.
 
-Untuk bisnis yg berjalan maka penempatan harus diboyong ke Cluster dengan GKE (Kubernetes) yang penerusannya menggunakan Load Balancing. Jika bisnis Anda sesuai untuk biaya tagihan minimum US$ 100 maka untuk meningkatkan kinerja layanan konfigurasinya bisa dilakukan.
-
 ===Update===
+Kedepan jika peningkatan bisnis Anda sudah berjalan maka penempatan di GAE baik Standard maupun Flexible semua penerusan nya perlu diatur dengan menggunakan Load Balancing.
+[[<img src=https://cdn-images-1.medium.com/max/1200/1*Zwd6oFv53d4aHSspW9g2Ag.png>|https://medium.com/swift2go/serverless-google-app-engine-flex-docker-runtime-cloud-sql-backend-with-swift-vapor-web-alfian-c8310acfea0d]]
+
+Jika bisnis Anda sesuai untuk biaya tagihan minimum US$ 100 maka untuk meningkatkan kinerja layanan konfigurasinya bisa dilakukan ke Cluster via GKE (Kubernetes). 
+
 Konfigurasi sebelum di pindah ke GKE harus diusahakan tetap berjalan dengan sub domain utama 'www'.  Tes agar dijalankan terlebih dahulu dengan sub domain baru diluar 'www' demikian jg Cloud SQL nya. Jadi begitu semua ok tinggal pindahkan via DNS domain sehingga bila ada trouble bisa cepat difungsikan kembali spt semula sampai masalahnya teratasi.
 
 Konfigurasinya dibuat dalam template di GCE untuk kemudian dijalankan di Cluster GKE. Selanjutnya Anda tinggal atur otomatisasi update aplikasi dan menaikkan spesifikasi server dengan memantau beban kerja di Cluster GKE dan Cloud SQL.
