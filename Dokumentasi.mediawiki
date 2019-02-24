@@ -1,6 +1,10 @@
 __TOC__
 ==Konfigurasi==
 Lihat ''[[Setel Penrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Penerusan]]''
+<table>
+  <thead>
+    <tr>
+      <td>
 # [[Beranda|https://www.chetabahana.com/beranda]]
 # [[Panduan|https://www.chetabahana.com/panduan]]
 ## [[Cara Berjualan|https://www.chetabahana.com/panduan/penjual]]
@@ -11,7 +15,11 @@ Lihat ''[[Setel Penrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki
 ## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]
 ## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]
 # [[Produk|https://www.chetabahana.com/produk]]
-# [[Blog|https://www.chetabahana.com/blog]]
+# [[Blog|https://www.chetabahana.com/blog]]</td>
+    </tr>
+  </tbody>
+</table>
+
 ```yaml
 App Yaml
 #gcloud app deploy --version=v1-2
