@@ -57,11 +57,11 @@ Biaya tagihan perbulan dengan spesifikasi serve paling minimum diperkirakan seki
 
 Untuk antisipasi tagihan saat kredit sudah expired selagi bisnis belum berkembang maka bisa antisipasi dengan menghentikan instance di GAE (Flexible) dan Cloud SQL. Layanan lain tak perlu di stop sepanjang bekerja dibawah Always Free.
 
+Jika bisnis Anda sesuai untuk biaya tagihan minimum US$ 100 maka untuk meningkatkan kinerja layanan konfigurasinya bisa dilakukan ke Cluster via GKE (Kubernetes). 
+
 ===Update===
 Kedepan jika peningkatan bisnis Anda sudah berjalan maka penempatan di GAE baik Standard maupun Flexible semua penerusan nya perlu diatur dengan menggunakan Load Balancing.
 [[<img src=https://cdn-images-1.medium.com/max/1200/1*Zwd6oFv53d4aHSspW9g2Ag.png>|https://medium.com/swift2go/serverless-google-app-engine-flex-docker-runtime-cloud-sql-backend-with-swift-vapor-web-alfian-c8310acfea0d]]
-
-Jika bisnis Anda sesuai untuk biaya tagihan minimum US$ 100 maka untuk meningkatkan kinerja layanan konfigurasinya bisa dilakukan ke Cluster via GKE (Kubernetes). 
 
 Konfigurasi sebelum di pindah ke GKE harus diusahakan tetap berjalan dengan sub domain utama 'www'.  Tes agar dijalankan terlebih dahulu dengan sub domain baru diluar 'www' demikian jg Cloud SQL nya. Jadi begitu semua ok tinggal pindahkan via DNS domain sehingga bila ada trouble bisa cepat difungsikan kembali spt semula sampai masalahnya teratasi.
 
