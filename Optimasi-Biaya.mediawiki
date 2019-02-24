@@ -49,12 +49,12 @@ Dari tabel ini dapat dilihat bahwa milestone dari project ini ada di [[Aplikasi 
 
 Alasan penempatan di GAE (Flexible) adalah karena GAE (Standard) tidak support untuk penempatan image docker. Penerusan URL di GAE (Flexible) bisa di expose dan diatur dan penerusan  tetap memakai domain utama spt di GAE Standar
 
-<img src=https://cdn-images-1.medium.com/max/1200/1*Zwd6oFv53d4aHSspW9g2Ag.png>
+[[<img src=https://cdn-images-1.medium.com/max/1200/1*Zwd6oFv53d4aHSspW9g2Ag.png>|https://medium.com/swift2go/serverless-google-app-engine-flex-docker-runtime-cloud-sql-backend-with-swift-vapor-web-alfian-c8310acfea0d]]
 
-Kedepan jika peningkatan bisnis Anda sudah berjalan semakin kencang maka penempatan di GAE semua harus diboyong ke Cluster dengan GKE (Kubernetes) yang penerusannya menggunakan Load Balancing. Untuk masalah pembiayaan Kita sudah bahas secara detil pada bagian ''[[Optimasi Biaya|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]]''.
+Kedepan jika peningkatan bisnis Anda sudah berjalan maka penempatan di GAE baik Standard maupun Flexible semua penerusan nya perlu diatur dengan menggunakan Load Balancing. Jika semakin kencang harus diboyong ke Cluster via GKE (Kubernetes). 
 
 ===Billing===
-Biaya tagihan perbulan dengan spesifikasi serve paling minimum diperkirakan sekitar US $30 hanya untuk Aplikasi Saleor ini saja. Untuk antisipasi Free Tier maka tagihan di setel untuk berada dibawah US $ 25 per bulan sehingga dalam satu tahun tidak lebih dari US $ 300/
+Biaya tagihan perbulan dengan spesifikasi serve paling minimum diperkirakan sekitar US $30 hanya untuk Aplikasi Saleor ini saja. Untuk antisipasi Free Tier maka tagihan di setel untuk berada dibawah US $ 25 per bulan sehingga dalam satu tahun tidak lebih dari US $ 300.
 
 Untuk antisipasi tagihan saat kredit sudah expired selagi bisnis belum berkembang maka bisa antisipasi dengan menghentikan instance di GAE (Flexible) dan Cloud SQL. Layanan lain tak perlu di stop sepanjang bekerja dibawah Always Free.
 
