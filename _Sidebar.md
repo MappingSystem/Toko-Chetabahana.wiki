@@ -19,7 +19,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Toko-Che
 * [[Beranda|Home]]
 * [[Monitor]]
   * [[Skema]]
-  * [[Promosi]]
+  * [[Publikasi]]
   * [[Stock Barang]]
 * [[Optimasi]]
   * [[Optimasi Biaya]]
