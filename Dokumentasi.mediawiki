@@ -4,7 +4,13 @@ Lihat ''[[Setel Penrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki
 <table>
   <thead>
     <tr>
-      <td>
+      <td>Topic
+</td>   
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>
 # [[Beranda|https://www.chetabahana.com/beranda]]
 # [[Panduan|https://www.chetabahana.com/panduan]]
 ## [[Cara Berjualan|https://www.chetabahana.com/panduan/penjual]]
