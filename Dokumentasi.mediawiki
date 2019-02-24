@@ -11,9 +11,10 @@ __TOC__
 ==Referensi==
 ==Navigasi==
 ==''Referensi''==
-* [[Getting Started|https://docs.getsaleor.com/en/latest/gettingstarted.html#getting-started]]
-* [[Documentation - pdf|https://media.readthedocs.org/pdf/saleor/stable/saleor.pdf]]
-* [[Saleor Releases - zip/tar.gz|https://github.com/mirumee/saleor/releases]]```
+* [[Mediawiki - Cara format|https://m.mediawiki.org/wiki/Help:Formatting]]
+* [[wikitext|https://en.m.wikipedia.org/wiki/Help:Wikitext]]
+* [[cheatsheet|https://en.m.wikipedia.org/wiki/Help:Cheatsheet]]
+* [[syntax|https://www.dokuwiki.org/wiki:syntax]]
 ```
 ===Halaman===
 Layout
