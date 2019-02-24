@@ -26,7 +26,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Toko-Che
   * [[Optimasi Waktu]]
   * [[Optimasi Tenaga]]
 * [[Penerapan]]
-  * [[Efisiensi]]
+  * [[Efisiensi Kerja]]
   * [[Otomasi Online]]
   * [[Otomasi Ofline]]
 * [[Pengembangan]]
