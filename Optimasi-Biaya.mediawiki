@@ -58,7 +58,7 @@ Untuk antisipasi tagihan saat kredit sudah expired selagi bisnis belum berkemban
 
 Untuk bisnis yg berjalan maka penempatan harus diboyong ke Cluster dengan GKE (Kubernetes) yang penerusannya menggunakan Load Balancing. Jika bisnis Anda sesuai untuk biaya tagihan minimum US$ 100 maka untuk meningkatkan kinerja layanan konfigurasinya bisa dilakukan.
 
-===Cara Update===
+===Update===
 Konfigurasi sebelum di pindah ke GKE harus diusahakan tetap berjalan dengan sub domain utama 'www'.  Tes agar dijalankan terlebih dahulu dengan sub domain baru diluar 'www' demikian jg Cloud SQL nya. Jadi begitu semua ok tinggal pindahkan via DNS domain sehingga bila ada trouble bisa cepat difungsikan kembali spt semula sampai masalahnya teratasi.
 
 Konfigurasinya dibuat dalam template di GCE untuk kemudian dijalankan di Cluster GKE. Selanjutnya Anda tinggal atur otomatisasi update aplikasi dan menaikkan spesifikasi server dengan memantau beban kerja di Cluster GKE dan Cloud SQL.
