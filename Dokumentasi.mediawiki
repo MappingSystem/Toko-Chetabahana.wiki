@@ -1,11 +1,41 @@
 __TOC__
 ==Konfigurasi==
-https://www.chetabahana.com/beranda
-https://www.chetabahana.com/panduan
-https://www.chetabahana.com/konsep/portfolio/index.html
-https://www.chetabahana.com/produk
-https://www.chetabahana.com/blog
+* [[Beranda|https://www.chetabahana.com/beranda]]
+* [[Panduan|https://www.chetabahana.com/panduan]]
+* [[Konsep|https://www.chetabahana.com/konsep/portfolio/index.html]]
+* [[Produk|https://www.chetabahana.com/produk]]
+* [[Blog|https://www.chetabahana.com/blog]]
+```yaml
+App Yaml
+#gcloud app deploy --version=v1-2
+env: standard
+runtime: python37
+instance_class: F1
+default_expiration: "10m"
 
+handlers:
+# site root
+- url: /
+  static_files: index.html
+  upload: index.html
+  
+- url: /product
+  static_files: template/shop-detail.html
+  upload: template/shop-detail.html
+  
+- url: /blog
+  static_files: blog/blog-post.html
+  upload: blog/blog-post.html
+  
+- url: /(.*)
+  static_files: \1
+  upload: .*
+
+- url: /.*
+  secure: always
+  redirect_http_response_code: 301
+  script: auto
+```
 Dispatch yaml
 ```yaml
 # gcloud app deploy dispatch.yaml
