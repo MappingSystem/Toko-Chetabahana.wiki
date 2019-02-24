@@ -7,9 +7,9 @@ Lihat ''[[Setel Pnrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/
 ## [[Cara Belanja|https://www.chetabahana.com/panduan/pembeli]]
 ## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]
 # [[Konsep|https://www.chetabahana.com/konsep]]
-## [[portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]
+## [[Portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]
 ## [[Jaringan kami|https://www.chetabahana.com/konsep/portfolio/index.html]]
-## [[portfolio|https://www.chetabahana.com/konsep/portfolio/index.
+## [[Sosial Media|https://www.chetabahana.com/konsep/portfolio/index.
 # [[Produk|https://www.chetabahana.com/produk]]
 # [[Blog|https://www.chetabahana.com/blog]]
 ```yaml
