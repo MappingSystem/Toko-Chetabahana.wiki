@@ -52,7 +52,9 @@ Alasan penempatan di GAE (Flexible) adalah karena GAE (Standard) tidak support u
 Penting juga agar komponen web satu sama lain dibuat sistem terpisah, konfigurasi ini penting antuk menambah asset dari website. Tujuannya selain pengunjung masih berada di site juga menghindari sistem shutdown secara keseluruhan bila ada problem di salah satu aplikasi.
 
 ===Billing===
-Biaya tagihan perbulan dengan spesifikasi server yang paling minimum untuk Aplikasi Saleor diperkirakan sekitar US $14. Jika digabung dengan biaya CloudSQL maka perlu di setel sebagai antisipasi tagihan supaya berada dibawah US $ 25 per bulan sehingga dalam satu tahun tidak lebih dari Free Tier US $ 300.
+Biaya tagihan perbulan dengan spesifikasi server yang paling minimum untuk Aplikasi Saleor diperkirakan sekitar US $14.
+
+Jika digabung dengan biaya CloudSQL maka perlu di setel sebagai antisipasi tagihan supaya berada dibawah US $ 25 per bulan sehingga dalam satu tahun tidak lebih dari Free Tier US $ 300.
 
 Untuk antisipasi tagihan saat kredit sudah expired selagi bisnis belum berkembang maka bisa antisipasi dengan menghentikan instance di GAE (Flexible) dan Cloud SQL. Layanan lain tak perlu di stop sepanjang bekerja dibawah Always Free.
 
