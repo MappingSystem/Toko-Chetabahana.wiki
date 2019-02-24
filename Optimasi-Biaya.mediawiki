@@ -60,7 +60,9 @@ Untuk antisipasi tagihan saat kredit sudah expired selagi bisnis belum berkemban
 Jika bisnis Anda sesuai untuk biaya tagihan minimum US$ 100 maka untuk meningkatkan kinerja layanan konfigurasinya bisa dilakukan ke Cluster via GKE (Kubernetes). 
 
 ===Update===
-Kedepan jika peningkatan bisnis Anda sudah berjalan maka penempatan di GAE baik Standard maupun Flexible semua perlu ditingkatkan ke GKE dan penerusan nya perlu diatur dengan menggunakan Load Balancing. Jika biayanya masih berat maka Anda bisa tempatkan dulu di ke GCE dan atur penerusan nya [[via Nginx|https://cloud.google.com/community/tutorials/https-load-balancing-nginx]].
+Kedepan jika peningkatan bisnis Anda sudah berjalan maka penempatan di GAE baik Standard maupun Flexible semua perlu ditingkatkan ke GKE dan penerusan nya perlu diatur dengan menggunakan Load Balancing. 
+
+Jika biayanya masih berat maka Anda bisa tempatkan dulu di ke GCE kemudian atur penerusan nya [[via Nginx|https://cloud.google.com/community/tutorials/https-load-balancing-nginx]].
 
 [[<img src=https://cdn-images-1.medium.com/max/1200/1*Zwd6oFv53d4aHSspW9g2Ag.png>|https://medium.com/swift2go/serverless-google-app-engine-flex-docker-runtime-cloud-sql-backend-with-swift-vapor-web-alfian-c8310acfea0d]]
 
