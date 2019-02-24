@@ -21,4 +21,5 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Toko-Che
   * [[Optimasi Biaya]]
   * [[Optimasi Waktu]]
   * [[Optimasi Tenaga]]
+* [[Implementasi]]
 * [[Pengembangan]]
