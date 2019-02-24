@@ -22,7 +22,7 @@ Dari tabel ini dapat dilihat bahwa milestone dari project ini ada di Aplikasi Sa
 
 Alasan penempatan di GAE (Flexible) adalah karena GAE (Standard) tidak support untuk penempatan image docker. Penerusan URL di GAE (Flexible) bisa di expose dan diatur dan penerusan  tetap memakai domain utama spt di GAE Standar
 
-Untuk bisnis yg berjalan maka penempatan harus diboyong ke Cluster dengan GKE (Kubernetes) yang penerusannya menggunakan Load Balancing. Kita sudah bahas secara detil pada bagian ''[[Optimasi Biaya|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]].
+Untuk bisnis yg berjalan maka penempatan harus diboyong ke Cluster dengan GKE (Kubernetes) yang penerusannya menggunakan Load Balancing. Kita sudah bahas secara detil pada bagian ''[[Optimasi Biaya|https://github.com/MarketLeader/Toko-Chetabahana/wiki/Optimasi-Biaya]]''.
 
 ===Penerusan===
 Lihat ''[[Setel Penrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Penerusan]]''
