@@ -2,28 +2,20 @@ __TOC__
 ==Konfigurasi==
 Lihat ''[[Setel Penrusan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Penerusan]]''
 <table>
-  <thead>
-    <tr>
-      <td>Topic
-</td>   
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>
-# [[Beranda|https://www.chetabahana.com/beranda]]
-# [[Panduan|https://www.chetabahana.com/panduan]]
-## [[Cara Berjualan|https://www.chetabahana.com/panduan/penjual]]
-## [[Cara Belanja|https://www.chetabahana.com/panduan/pembeli]]
-## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]
-# [[Konsep|https://www.chetabahana.com/konsep]]
-## [[Portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]
-## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]
-## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]
-# [[Produk|https://www.chetabahana.com/produk]]
-# [[Blog|https://www.chetabahana.com/blog]]</td>
-    </tr>
-  </tbody>
+  <thead><tr><th>Topic</th></tr></thead>
+  <tbody><tr>   
+    <td># [[Beranda|https://www.chetabahana.com/beranda]]</td>
+    <td># [[Panduan|https://www.chetabahana.com/panduan]]</td>
+    <td>## [[Cara Berjualan|https://www.chetabahana.com/panduan/penjual]]</td>
+    <td>## [[Cara Belanja|https://www.chetabahana.com/panduan/pembeli]]</td>
+    <td>## [[Syarat dan Ketentuan|https://www.chetabahana.com/panduan/terms]]</td>
+    <td># [[Konsep|https://www.chetabahana.com/konsep]]</td>
+    <td>## [[Portfolio|https://www.chetabahana.com/konsep/portfolio/index.html]]</td>
+    <td>## [[Jaringan kami|https://www.chetabahana.com/konsep/jaringan]]</td>
+    <td>## [[Sosial Media|https://www.chetabahana.com/konsep/sosmed]]</td>
+    <td># [[Produk|https://www.chetabahana.com/produk]]</td>
+    <td># [[Blog|https://www.chetabahana.com/blog]]</td>
+  </tr></tbody>
 </table>
 
 ```yaml
