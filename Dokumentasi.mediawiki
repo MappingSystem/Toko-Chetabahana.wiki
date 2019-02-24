@@ -1,6 +1,7 @@
 __TOC__
 ==Navigasi==
 ===Side Bar===
+===Halaman===
 Layout
 <table>
   <thead>
