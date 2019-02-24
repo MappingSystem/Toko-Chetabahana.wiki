@@ -1,6 +1,7 @@
 __TOC__
 ==Navigasi==
-===Layout===
+===Side Bar===
+Layout
 <table>
   <thead>
     <tr>
@@ -45,7 +46,7 @@ Content goes here..
   </tbody>
 </table>
 
-===Kode HTML===
+Kode HTML
 ```html
 <table>
   <thead>
@@ -91,7 +92,7 @@ Content goes here..
   </tbody>
 </table>
 ```
-==Footer==
+===Footer===
 ```txt
 ## License
 
