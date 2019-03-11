@@ -24,6 +24,7 @@ You are on the **wiki** of our **[repo](https://github.com/MarketLeader/Toko-Che
   * [[Stok Barang]]
 * [[Optimasi]]
   * [[Optimasi Biaya]]
+  * [[Optimasi Quota]]
   * [[Optimasi Waktu]]
   * [[Optimasi Tenaga]]
 * [[Penerapan]]
