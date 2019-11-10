@@ -217,9 +217,9 @@ This documentation is licensed under Apache License, Version 2.0.
 ```
 __TOC__
 
+==Arsitektur==
 ==Konfigurasi==
-==Referensi==
-==Navigasi==
+==Pengembangan==
 ==''Referensi''==
 * [[Mediawiki - Cara format|https://m.mediawiki.org/wiki/Help:Formatting]]
 * [[wikitext|https://en.m.wikipedia.org/wiki/Help:Wikitext]]
