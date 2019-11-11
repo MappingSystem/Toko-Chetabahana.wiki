@@ -218,7 +218,8 @@ This documentation is licensed under Apache License, Version 2.0.
 __TOC__
 
 ==Arsitektur==
-[[<img src=https://cdn-images-1.medium.com/max/800/1*CRfxz7giEu_UEehnVde5IQ.png>|https://en.wikipedia.org/wiki/CI/CD]]
+Deskripsi
+[[<img src=images.png>|https://en.wikipedia.org/wiki/CI/CD]]
 ==Konfigurasi==
 ==Pengembangan==
 ==''Referensi''==
