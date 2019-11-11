@@ -215,10 +215,9 @@ This documentation is licensed under Apache License, Version 2.0.
 ```
 ===TOC===
 ```
-__TOC__
-
-==Arsitektur==
 Deskripsi
+__TOC__
+==Arsitektur==
 [[<img src=images.png>|https://en.wikipedia.org/wiki/CI/CD]]
 ==Konfigurasi==
 ==Pengembangan==
