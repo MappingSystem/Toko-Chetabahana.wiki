@@ -1,3 +1,0 @@
-* https://cloud.google.com/free/
-* https://cloud.google.com/free/docs/gcp-free-tier
-* https://console.cloud.google.com/iam-admin/quotas
